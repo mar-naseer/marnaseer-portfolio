@@ -1,6 +1,6 @@
 # 👋 Hi, I'm Abdur Rehman Naseer Md.
 
-**Aspiring Data Scientist/Engineer | AI & ML Enthusiast | Tech Enthusiast | Osmania University Graduate**
+**| AI & ML Enthusiast | Tech Enthusiast | Osmania University Graduate**
 
 **Working at Azista Space APRIL division as ML Engineer**
 
