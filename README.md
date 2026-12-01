@@ -74,7 +74,6 @@ I'm a Computer Science graduate from Osmania University (CSE-AIML) with practica
 * 🔗 [LinkedIn](https://www.linkedin.com/in/marnaseer/)
 * 🌐 [Portfolio Website](https://mar-naseer.github.io/marnaseer-portfolio/)
 
-
 ---
 
 > “Always learning, always growing. Let’s build the future with code.
