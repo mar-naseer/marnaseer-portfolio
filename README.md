@@ -2,7 +2,7 @@
 
 **| AI & ML Enthusiast | Tech Enthusiast | Osmania University Graduate**
 
-**Working as ML Engineer at Azista Space APRIL**
+**Working as ML Engineer at Azista Space APRIL, Hyd**
 
 Welcome to my portfolio! This website is a live showcase of my technical journey, hands-on projects, and career goals in the fields of Python, Machine Learning, Open CV.
 
