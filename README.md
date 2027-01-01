@@ -1,4 +1,4 @@
-# 👋 Hi, I'm A Rehman Naseer Md.
+# 👋 Hi, I'm A Rehman Naseer Md
 
 **| AI & ML Enthusiast | Tech Enthusiast | Osmania University Graduate**
 
